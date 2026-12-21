@@ -1,0 +1,10 @@
+file_format: "1"
+id: corkeyboard
+name: corkeyboard
+type: shield
+url: https://nicekeyboards.com/nice-nano/
+requires:
+  - nice_nano
+features:
+  - keys
+siblings:
