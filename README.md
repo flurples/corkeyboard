@@ -29,7 +29,8 @@ build video:<youtube link>
 - weight will need 4x m3 threads tapped from the bottom size, and 4x m2 threads tapped from the top side
 - standoffs can be 3d printed for nearly free
 - to solder the nice!nano v2 to the pcb, you will need to cut down the headers to 1x9, 1x6, and 1x3 strips
-- trim the diode leads with flush cutters to avoid interference with the stabilizer wire
+- trim the diode leads after soldering with flush cutters to avoid interference with the stabilizer wire
+- trim the headers after soldering with flush cutters to avoid interference with the switches
 - recommended pcb assembly order: diodes > stabilizer > headers (pcb side) > switches & plate > nice!nano v2
 
 ## disclaimer
