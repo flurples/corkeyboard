@@ -1,7 +1,7 @@
 # corkeyboard
 a cork keyboard, but it doesn't necessarily need to be made of cork
 
-<image>
+<img width="4032" height="2268" alt="IMG_2236" src="https://github.com/user-attachments/assets/0f35ce46-8ec6-49cc-b1db-7c27150d60bb" />
 build video:<youtube link>
 
 ## features
@@ -25,3 +25,18 @@ build video:<youtube link>
 - 40% compatible keycaps
 
 ## notes
+- case can be made of any material, but I used dense cork cut down to size from a large yoga block
+- weight will need 4x m3 threads tapped from the bottom size, and 4x m2 threads tapped from the top side
+- to solder the nice!nano v2 to the pcb, you will need to cut down the headers to 1x9, 1x6, and 1x3 strips
+- trim the diode leads with flush cutters to avoid interference with the stabilizer wire
+- recommended pcb assembly order: diodes > stabilizer > headers (pcb side) > switches & plate > nice!nano v2
+
+## disclaimer
+I do not sell any products, and I am not affiliated with any vendors who claim to sell my designs. if you choose to support these vendors, I am not responsible for any issues you may encounter with them.
+
+## gallery
+
+<img width="4032" height="2268" alt="IMG_2233" src="https://github.com/user-attachments/assets/055b9100-500c-4a9c-872c-7543819f4b60" />
+<img width="4032" height="2268" alt="IMG_2232" src="https://github.com/user-attachments/assets/36c4af4c-5acc-4497-81d0-91a7f83a42fd" />
+<img width="4032" height="2268" alt="IMG_2227" src="https://github.com/user-attachments/assets/c97309d4-c332-4d3d-b3c6-f3cce8fc0ee4" />
+<img width="3760" height="2115" alt="IMG_2230" src="https://github.com/user-attachments/assets/2629bf17-abae-4ae1-b6b2-79ac701b4d85" />
