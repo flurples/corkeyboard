@@ -5,6 +5,7 @@ a cork keyboard, but it doesn't necessarily need to be made of cork
 build video:<youtube link>
 
 ## features
+- thick geometry for softer materials like cork or wood
 - o-ring tray mount
 - 40% hhkb layout
 - 7° typing angle
