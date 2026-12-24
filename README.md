@@ -2,7 +2,7 @@
 a cork keyboard, but it doesn't necessarily need to be made of cork
 
 <img width="4032" height="2268" alt="IMG_2236" src="https://github.com/user-attachments/assets/0f35ce46-8ec6-49cc-b1db-7c27150d60bb" />
-build video:<youtube link>
+build video: https://youtu.be/U5bL_l39_rY
 
 ## features
 - thick case geometry for softer materials like cork or wood
